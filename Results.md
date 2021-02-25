@@ -1,1 +1,0 @@
-Do you want to see every result we have right now? Select from belove what you want
