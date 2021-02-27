@@ -10,7 +10,7 @@ Top 5 item used for killing \
 ![top 5 item used for killing](https://github.com/TechAle/salc1-data-mining/blob/master/results/kills/top5items.png)\
 Top 10 Y Deaths \
 ![top 5 y death img](https://github.com/TechAle/salc1-data-mining/blob/master/results/kills/top5y.png)\
-Full datasets:
+Full datasets:\
 [item dataset](https://github.com/TechAle/salc1-data-mining/blob/master/results/kills/itemClass.csv)\
 [Killer Dataset](https://github.com/TechAle/salc1-data-mining/blob/master/results/kills/killerClass.csv)\
 [Spawn killer DataSet](https://github.com/TechAle/salc1-data-mining/blob/master/results/kills/spawnClass.csv)\
