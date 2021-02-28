@@ -15,4 +15,8 @@ Full datasets:\
 [Killer Dataset](https://github.com/TechAle/salc1-data-mining/blob/master/results/kills/killerClass.csv)\
 [Spawn killer DataSet](https://github.com/TechAle/salc1-data-mining/blob/master/results/kills/spawnClass.csv)\
 [Victim DataSet](https://github.com/TechAle/salc1-data-mining/blob/master/results/kills/victimClass.csvt)\
-[Y Death DataSet](https://github.com/TechAle/salc1-data-mining/blob/master/results/kills/yClass.csv)
+[Y Death DataSet](https://github.com/TechAle/salc1-data-mining/blob/master/results/kills/yClass.csv)\
+\
+Note this: because in the databases given there were not the coords of death, i did this: \
+After getting the xyz of log-in, i putted them on the player death. \
+I know this is not precise, but it's the highest i could do
