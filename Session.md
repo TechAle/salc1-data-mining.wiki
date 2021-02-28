@@ -31,7 +31,7 @@ Classification for who had a bad day so decided to kill everything he saw:\
 Classification of who like killing poor animals:\
 ![top5MobsAll](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/mob_kills/top5MobsAll.png)
 
-full datasets:
+full datasets:\
 [Mobs killed 1 session](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/mob_kills/mob_killsOne.csv)\
 [Mobs killed ](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/mob_kills/mob_killsAll.csv)\
 [Afk time in 1 session](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/afk_time/afk_timeOne.csv)\
