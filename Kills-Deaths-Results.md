@@ -19,4 +19,5 @@ Full datasets:\
 \
 Note this: because in the databases given there were not the coords of death, i did this: \
 After getting the xyz of log-in, i putted them on the player death. \
-I know this is not precise, but it's the highest i could do
+I know this is not precise, but it's the highest i could do \
++ The database is not entirely complete, a lot of parts are missing
