@@ -23,13 +23,13 @@ People have died a total of 394691 times. \
 Classification for most deaths in 1 session: \
 ![top5DeathOne](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/deaths/top5DeathsOne.png)\
 Classification most deaths: \
-![top5DeathAll](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/deaths/top5DeathsAll.png)\
+![top5DeathAll](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/deaths/top5DeathsAll.png)
 ## Mobs Killed
 People have killed a total of 1298099 animals. \
 Classification for who had a bad day so decided to kill everything he saw:\
 ![top5MobOne](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/mob_kills/top5MobsOne.png)\
 Classification of who like killing poor animals:\
-![top5MobsAll](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/mob_kills/top5MobsAll.png)\
+![top5MobsAll](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/mob_kills/top5MobsAll.png)
 
 full datasets:
 [Mobs killed 1 session](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/mob_kills/mob_killsOne.csv)\
