@@ -32,11 +32,11 @@ Classification of who like killing poor animals:\
 ![top5MobsAll](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/mob_kills/top5MobsAll.png)
 
 full datasets:\
-[Mobs killed 1 session](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/mob_kills/mob_killsOne.csv)\
-[Mobs killed ](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/mob_kills/mob_killsAll.csv)\
-[Afk time in 1 session](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/afk_time/afk_timeOne.csv)\
-[Afk Time](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/afk_time/afk_timeAll.csv)\
-[Deaths 1 session](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/deaths/deathsOne.csv)\
-[Deaths](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/deaths/deathsAll.csv)\
-[Time spent during 1 session](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/time/timeOne.csv)\
-[Time spent](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/time/timeAll.csv)
+[Mobs killed 1 session](https://drive.google.com/file/d/11qsfAjmIPnj4QLkV6xIUAJAfmW40I47o/view?usp=sharing)\
+[Mobs killed ](https://drive.google.com/file/d/11B2POa6ZPDzJv5fgpB6RuDLKVMzZi3sB/view?usp=sharing)\
+[Afk time in 1 session](https://drive.google.com/file/d/1F95zC5RfBE4wfdoKEaR6x0oW2kg2QptV/view?usp=sharing)\
+[Afk Time](https://drive.google.com/file/d/1IVoJbfmmuSsmQEpJYPcFnrsqaC1UGsnK/view?usp=sharing)\
+[Deaths 1 session](https://drive.google.com/file/d/1QORUYH8miUybST_CRngGaWyXpAOjsFiU/view?usp=sharing)\
+[Deaths](https://drive.google.com/file/d/1n_2gvmALfUdi2EQ3ThApCj9mRaRHa3qy/view?usp=sharing)\
+[Time spent during 1 session](https://drive.google.com/file/d/1DjI2qNbbAxnBsw86T8x8itETHo01wRps/view?usp=sharing)\
+[Time spent](https://drive.google.com/file/d/1LKDUXkRI8-wXKvH4IPr_yfJrREVpLmt9/view?usp=sharing)
