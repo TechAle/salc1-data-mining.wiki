@@ -13,7 +13,7 @@ Classification of most time spent in 1 session:
 Classification of time spent overall:\
 ![top5All](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/time/top5TimeAll.png)
 ## Time spent afk
-Total time spent from everyone 47664846681 minutes, that is 33100587.97 days, that is 90686.54 years
+Total time spent from everyone 794414.11 minutes, that is 551.68 days, that is 1.51 years
 Classification of most time spent in 1 session:\
 ![top5AfkOne](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/afk_time/top5AfkOne.png)\
 Classification of time spent afk overall:\
