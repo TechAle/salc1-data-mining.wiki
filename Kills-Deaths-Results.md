@@ -11,11 +11,11 @@ Top 5 item used for killing \
 Top 10 Y Deaths \
 ![top 5 y death img](https://github.com/TechAle/salc1-data-mining/blob/master/results/kills/top5y.png)\
 Full datasets:\
-[item dataset](https://github.com/TechAle/salc1-data-mining/blob/master/results/kills/itemClass.csv)\
-[Killer Dataset](https://github.com/TechAle/salc1-data-mining/blob/master/results/kills/killerClass.csv)\
-[Spawn killer DataSet](https://github.com/TechAle/salc1-data-mining/blob/master/results/kills/spawnClass.csv)\
-[Victim DataSet](https://github.com/TechAle/salc1-data-mining/blob/master/results/kills/victimClass.csvt)\
-[Y Death DataSet](https://github.com/TechAle/salc1-data-mining/blob/master/results/kills/yClass.csv)\
+[item dataset](https://drive.google.com/file/d/1XCAPLLKLh2XOli19t6M-12EYY6NIn_jJ/view?usp=sharing)\
+[Killer Dataset](https://drive.google.com/file/d/188bknvv7yWWl-c8T_3mIrjWdBe7Ko9ZM/view?usp=sharing)\
+[Spawn killer DataSet](https://drive.google.com/file/d/1Sn6Ibd9O6kO_8pzqO5U_CYkllaUGCNLQ/view?usp=sharing)\
+[Victim DataSet](https://drive.google.com/file/d/1yxpUAMDshYhDPfkhSeIh7qo4DuM4COh9/view?usp=sharing)\
+[Y Death DataSet](https://drive.google.com/file/d/1TPHSC57tHZ--Cgxsbki-fbY34_SgMt-l/view?usp=sharing)\
 \
 Note this: because in the databases given there were not the coords of death, i did this: \
 After getting the xyz of log-in, i putted them on the player death. \
