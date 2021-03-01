@@ -30,6 +30,12 @@ Classification for who had a bad day so decided to kill everything he saw:\
 ![top5MobOne](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/mob_kills/top5MobsOne.png)\
 Classification of who like killing poor animals:\
 ![top5MobsAll](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/mob_kills/top5MobsAll.png)
+## Time Spent 
+People have spent online a total of 8680906.77 minutes, that is 6028,406944 days or 16,51 years
+Classification of most time spent in 1 session:\
+![Top5TOtalTimeOne](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/totalTime/top5TotalTimeOne.png)\
+Classification of time spent:\
+![top5TotalTimeAll](https://github.com/TechAle/salc1-data-mining/blob/master/results/session/totalTime/top5TotalTimeAll.png)
 
 full datasets:\
 [Mobs killed 1 session](https://drive.google.com/file/d/11qsfAjmIPnj4QLkV6xIUAJAfmW40I47o/view?usp=sharing)\
