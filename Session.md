@@ -44,5 +44,7 @@ full datasets:\
 [Afk Time](https://drive.google.com/file/d/1IVoJbfmmuSsmQEpJYPcFnrsqaC1UGsnK/view?usp=sharing)\
 [Deaths 1 session](https://drive.google.com/file/d/1QORUYH8miUybST_CRngGaWyXpAOjsFiU/view?usp=sharing)\
 [Deaths](https://drive.google.com/file/d/1n_2gvmALfUdi2EQ3ThApCj9mRaRHa3qy/view?usp=sharing)\
-[Time spent during 1 session](https://drive.google.com/file/d/1DjI2qNbbAxnBsw86T8x8itETHo01wRps/view?usp=sharing)\
-[Time spent](https://drive.google.com/file/d/1LKDUXkRI8-wXKvH4IPr_yfJrREVpLmt9/view?usp=sharing)
+[Time spent not afk during 1 session](https://drive.google.com/file/d/1DjI2qNbbAxnBsw86T8x8itETHo01wRps/view?usp=sharing)\
+[Time spent not afk](https://drive.google.com/file/d/1LKDUXkRI8-wXKvH4IPr_yfJrREVpLmt9/view?usp=sharing)
+[Time Spent 1 session](https://drive.google.com/file/d/16n2DUjyJ7KPZGyzQNk1X4bu0YaIMZmtp/view?usp=sharing)
+[Time Spent](https://drive.google.com/file/d/1-UrDdeKpjOpYLxnt-5A5yOCU66RhrV7e/view?usp=sharing)
